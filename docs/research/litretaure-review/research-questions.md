@@ -44,3 +44,17 @@ RQ-09: How hardware limitaion such as GPU, CPU, and RAM effects on video process
 RQ-10: What is the relationship between accuracy, processing speed, and conumption of computational resources?
 
 RQ-11: Which standards and methods used for evaluating real-time systems function in scientific researches?
+
+### Area 03 - Forensic Intelligence
+Reseach Objective: Understanding the concepts, principles, and structure of Forensic Intelligence platforms.
+
+RQ-12: What is the concepts of forensic intelligence and how does it differ from traditional methods of managing criminal information?
+
+RQ-13: Which module and components create forensic intelligence platform?
+
+RQ-14: How dispertion of information and linkage blindness problem effects on criminal investigation process?
+
+RQ-15: What are the benifits and challenges of integrating informations, case files, and forensic evidences?
+
+RQ-16: What is the Artifical Intelligence role in supporting of criminal investigation and what is the limitations?
+
