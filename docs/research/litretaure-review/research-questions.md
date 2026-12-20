@@ -58,3 +58,24 @@ RQ-15: What are the benifits and challenges of integrating informations, case fi
 
 RQ-16: What is the Artifical Intelligence role in supporting of criminal investigation and what is the limitations?
 
+### Area 04 - Case & Evidence Management
+Research Objective: Understanding requirements and principles of management of informations, cases, and forensic criminal evidence.
+
+RQ-17: What are the capabilities and workflows of forensic cases management information systems?
+
+RQ-18: What are the steps of evidence lifecycle?
+
+RQ-19: What is chain of custody concept and how preserves the traceability and credibility of evidence?
+
+RQ-20: What methods are used for recording, categorizing, storing, searching, and retrieving evidence?
+
+RQ-21: How are the relationships between individuals, cases, events, and evidence modeled in criminal information systems?
+
+### Area 05 - System Architecture
+Research Objective: Understanding suitable architectures for building a modular, integrated, and extensible platform.
+
+RQ-22: Which software architectures are suitable for systems that include artificial intelligence modules?
+
+RQ-23: What are the advantages and limitations of Monolithic, Modular Monolith, and Microservices architectures?
+
+RQ-24: 
