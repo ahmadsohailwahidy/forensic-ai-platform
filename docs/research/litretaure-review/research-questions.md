@@ -99,4 +99,10 @@ RQ-31: How can human review of results (human-in-the-loop) reduce the risk of in
 
 RQ-32: What ethical and privacy principles must be observed regarding the collection, use, storage, and deletion of images of volunteers in academic research?
 
-
+## 4. Important Points
+- These 32 questions serve as a guide for the literature review. It is not necessary to include all of them as formal research questions within the monograph.
+- A single scientific paper may address multiple questions.
+- For each question, a substantiated answer—supported by a scientific source—must be identified.
+- At this stage, no definitive selection is made regarding specific AI models, programming languages, databases, or architectural frameworks.
+- Fingerprint identification, DNA analysis, and the specialized analysis of other forms of evidence—as outlined in the proposal—remain within the scope of future development.
+- "Chain of Custody" has been identified as a subject for study; the extent of its implementation will be determined during the requirements analysis phase.
