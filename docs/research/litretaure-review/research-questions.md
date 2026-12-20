@@ -78,4 +78,10 @@ RQ-22: Which software architectures are suitable for systems that include artifi
 
 RQ-23: What are the advantages and limitations of Monolithic, Modular Monolith, and Microservices architectures?
 
-RQ-24: 
+RQ-24: How can artificial intelligence modules be integrated with the backend, frontend, and database?
+
+RQ-25: What methods are used for the real-time transmission of results and alerts between system components?
+
+RQ-26: How can the system architecture be designed so that adding new specialized features in the future does not require extensive changes?
+
+
