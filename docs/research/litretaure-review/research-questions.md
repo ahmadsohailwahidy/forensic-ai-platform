@@ -84,4 +84,19 @@ RQ-25: What methods are used for the real-time transmission of results and alert
 
 RQ-26: How can the system architecture be designed so that adding new specialized features in the future does not require extensive changes?
 
+### Area 06 - Security, Privacy & Ethics
+Research Objective: Understanding the principles of protecting sensitive information, access management, and the responsible use of artificial intelligence.
+
+RQ-27: What security threats and challenges do biometric and criminal information management systems face?
+
+RQ-28: What methods exist for protecting sensitive information during storage, transmission, and processing?
+
+RQ-29: How do Role-Based Access Control (RBAC) and audit logging help protect information?
+
+RQ-30: What are the scientific, social, and ethical consequences of identification errors and algorithmic bias?
+
+RQ-31: How can human review of results (human-in-the-loop) reduce the risk of incorrect decision-making?
+
+RQ-32: What ethical and privacy principles must be observed regarding the collection, use, storage, and deletion of images of volunteers in academic research?
+
 
